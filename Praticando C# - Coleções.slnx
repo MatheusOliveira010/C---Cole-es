@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Arrays/Arrays.csproj" />
+  <Project Path="Conjuntos/Conjuntos.csproj" Id="7e7b14ee-8ee8-4662-afd7-0b8782d0724b" />
+  <Project Path="Dicionarios/Dicionarios.csproj" Id="5541458c-7835-4ca2-9bf1-17173eabb009" />
+  <Project Path="Listas/Listas.csproj" Id="6c3f06d6-5874-4c53-b923-93c2df22b0bb" />
+</Solution>
